@@ -1,0 +1,502 @@
+/* AUTHOR: Salome Lefa Mphoka
+   DATE: 13/07/2025
+   File Name: styles.css
+   */
+
+
+/* StyleSheet/styles.css */
+*,figure,figcaption{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Arial, sans-serif;
+}
+
+header.sticky {
+  position: sticky;
+  top: 0;
+  background-color: #800000;
+  color: white;
+  padding: 1em;
+  z-index: 1000;
+}
+
+.logo {
+  width: 150px;
+  display: block;
+  margin: 0 auto;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  background-color: black;
+}
+
+nav li {
+  margin: 0 15px;
+  border-top: none;
+}
+
+nav li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  display: block;
+}
+
+main {
+  background-color: #fff;
+  padding: 2em;
+  font-size: 1.1em;
+}
+/* HERO SECTION*/
+.hero-section {
+  display: flex;
+  gap: 2em;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  margin-bottom: 2em;
+}
+
+.hero-section img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 250px;
+}
+
+
+footer {
+  background-color: #800000;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.round {
+  border-radius: 10px;
+}
+ /*STYLING THE PRODUCT LINE*/
+.product {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1em;
+  margin: 1em;
+  background-color: #f9f9f9;
+  flex: 1 1 200px;
+  max-width: 250px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  justify-content: center;
+}
+
+.product img {
+  height: 120px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product h2 {
+  font-size: 1em;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.product p, .product ul, .product dl {
+  font-size: 0.9em;
+  margin-bottom: 0.5em;
+}
+
+.action {
+  color: maroon;
+  font-weight: bold;
+}
+
+.external-link {
+  color: maroon;
+  text-decoration: underline;
+}
+
+.map {
+  width: 100%;
+  height: 300px;
+  border: none;
+  margin-top: 1em;
+}
+
+.hours {
+  list-style: square;
+  padding-left: 20px;
+  margin-bottom: 1em;
+}
+
+.tel-link {
+  color: green;
+  text-decoration: none;
+}
+/* MOBILE ESSENTIALS FOR HOMEPAGE */
+
+@media (max-width: 768px) {
+	
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav li {
+    margin: 10px 0;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product {
+    max-width: 90%;
+    margin: 1em auto;
+  }
+
+  .quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .quick-links a {
+    background: #e0e0e0;
+    padding: 1rem;
+    text-align: center;
+    text-decoration: none;
+    color: #000;
+    border-radius: 4px;
+    font-weight: bold;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: white;
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1001;
+  }
+
+  .mobile-nav {
+    display: none;
+    background: #000;
+  }
+
+  .mobile-nav.active {
+    display: block;
+  }
+
+  .mobile-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .mobile-nav li {
+    border-top: 1px solid #333;
+  }
+
+  .mobile-nav a {
+    display: block;
+    padding: 1rem;
+    color: white;
+    text-decoration: none;
+  }
+}
+/* MOBILE ESSENTIAL CONTENT FOR PRODUCTS PAGE */
+.mobile-essentials {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f2f2f2;
+}
+
+.mobile-button {
+  display: block;
+  text-align: center;
+  background-color: #800000;
+  color: white;
+  padding: 1rem;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Mobile Essentials for Contact Page */
+.mobile-essentials {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f2f2f2;
+  margin: 1em 0;
+}
+
+.mobile-button {
+  display: block;
+  text-align: center;
+  background-color: #800000;
+  color: #fff;
+  padding: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* For larger screens: show 3-column grid */
+@media (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid aside {
+    grid-column: span 3;
+  }
+  body {
+    font-size: 1.2em;
+  }
+
+  main {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+}
+
+.grid article,
+.grid aside {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Media query tablet*/
+@media screen and (min-width: 600px) and (max-width: 991px) {
+
+  /* Tablet-specific content toggle */
+  .mobile {
+    display: none;
+  }
+
+  .tablet-desktop {
+    display: block;
+  }
+
+  /* Remove sticky header */
+  header.sticky {
+    position: static;
+  }
+
+  /* Default height & width for map */
+  iframe.map {
+    width: 600px;
+    height: 450px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .grid aside {
+    grid-column: 1 / -1;
+  }
+}
+/*media query desktop*/
+@media screen and (min-width: 992px) {
+	/* Styling heading elements*/
+main h1,
+  main h2,
+  main h3 {
+    color: #800000;
+    font-family: 'Segoe UI', sans-serif;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  /* Header layout */
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Unified navigation area */
+  nav {
+    background: #f2f2f2;
+    flex-grow: 1;
+    padding: 10px;
+  }
+
+  /* Desktop nav list styling */
+  nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+
+  /* Desktop nav items with borders */
+  nav li {
+    display: inline-block;
+    padding: 10px 20px;
+    border-right: 1px solid #ccc;
+  }
+
+  nav li:last-child {
+    border-right: none;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+  }
+nav a:hover {
+    background-color: #800000;
+    color: white;
+    border-radius: 4px;
+  }
+
+  /* Desktop main layout */
+  main {
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  /* multiple column layout*/
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .grid aside {
+    grid-column: 1 / -1;
+  }
+  .hero-section {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hero-text {
+    font-size: 1.1em;
+    line-height: 1.6;
+  }
+
+  .new-div {
+    background-color: #f9f9f9;
+    padding: 1em;
+    border-radius: 8px;
+  }
+}
+
+}
+/* styling for the product elements*/
+body.products main article {
+  padding: 15px;
+}
+
+body.products main article h3 {
+  text-align: center;
+  font-size: 1.8rem;
+}
+
+body.products main article img {
+  display: block;
+  margin: 0 auto 15px;
+  max-width: 100%;
+  height: auto;
+}
+
+body.products main article:nth-of-type(2) {
+  background-color: #f0f8ff;
+}
+
+body.products main article ul {
+  margin-left: 20px;
+}
+
+body.products main aside {
+  background-color: #e0f7fa;
+  padding: 15px;
+  margin-top: 20px;
+  border-left: 4px solid #00796b;
+  font-style: italic;
+}
+
+body.products main.grid aside {
+  grid-column: 1 / -1;
+}
+@media print {
+  body {
+    background: none;
+    color: black;
+    font-size: 12pt;
+  }
+
+  nav, footer, .mobile-essentials {
+    display: none;
+  }
+
+  main {
+    padding: 0;
+  }
+
+  .product {
+    border: none;
+    box-shadow: none;
+  }
+}
+@media screen and (min-width: 600px) and (max-width: 991px) {
+  #packages-section {
+    background: linear-gradient(to right, #ffe0e0, #fff4e6);
+    padding: 1em;
+    border-radius: 8px;
+  }
+}
+@media screen and (max-width: 600px) {
+  .mobile h3 {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  }
+}
